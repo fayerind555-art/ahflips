@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "ahflip",
+  "version": "${version}",
+  "name": "AH Flip",
+  "description": "Auction house flipper: /ahflip <item>",
+  "environment": "client",
+  "entrypoints": { "client": ["com.ahflip.AhFlipMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

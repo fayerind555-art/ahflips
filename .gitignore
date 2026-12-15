@@ -1,0 +1,7 @@
+.gradle/
+build/
+output/
+build-error.txt
+run/
+.idea/
+*.iml
